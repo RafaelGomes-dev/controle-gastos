@@ -18,4 +18,4 @@ Um sistema moderno e responsivo de gestão financeira pessoal. Desenvolvido para
 
 1. Clone o repositório:
 ```bash
-git clone [https://github.com/SEU-USUARIO/controle-gastos.git](https://github.com/SEU-USUARIO/controle-gastos.git)
+git clone [https://github.com/RafaelGomes-dev/controle-gastos.git](https://github.com/RafaelGomes-dev/controle-gastos.git)
