@@ -1,0 +1,12 @@
+# Arquivos de banco de dados
+banco.db
+instance/
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Arquivos de ambiente virtual 
+venv/
+env/
+.env
